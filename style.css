@@ -14,7 +14,7 @@
         }
 
         .container {
-            background-color: rgb(114, 32, 32);
+            background-color: rgb(255, 255, 255);
             width: 400px;
             padding: 30px;
             border-radius: 12px;
@@ -60,7 +60,7 @@
             border-radius: 6px;
             cursor: pointer;
             font-size: 15px;
-            color: white;
+            color: rgb(254, 255, 254);
         }
 
         .cadastrar {

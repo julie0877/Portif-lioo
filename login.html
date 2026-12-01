@@ -4,21 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
+    <link rel="stylesheet" href="login.css">
 </head>
 <body>
-    <h1>Login</h1>
-     <form>
-            <label>Nome:</label>
-            <input type="text" placeholder="Digite seu nome" required>
+        <div class="container">
+        <div class="login-box">
 
-            <label>Telefone:</label>
-            <input type="tel" placeholder="Digite seu telefone" required>
+            <h1>Bem-vindo!</h1>
+            <p>Preencha seus dados para entrar</p>
 
-            <label>E-mail:</label>
-            <input type="email" placeholder="Digite seu e-mail" required>
+            <form>
+                <div class="input-box">
+                    <label>Nome</label>
+                    <input type="text" placeholder="Digite seu nome" required>
+                </div>
 
-            <button type="submit">Entrar</button>
-        </form>
+                <div class="input-box">
+                    <label>Telefone</label>
+                    <input type="tel" placeholder="Digite seu telefone" required>
+                </div>
+
+                <div class="input-box">
+                    <label>E-mail</label>
+                    <input type="email" placeholder="Digite seu e-mail" required>
+                </div>
+
+                 <button><a href="index.html" target="_blank">Cadastrar</a></button>
+            </form>
+
+        </div>
     </div>
 </body>
 </html>

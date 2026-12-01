@@ -1,0 +1,283 @@
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #c9a9e8;
+    color: white;
+}
+
+/* MENU */
+header {
+    background-color: #a77bd1;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e8dcf4;
+}
+
+/* INÍCIO */
+.inicio {
+    min-height: 400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 30px;
+}
+
+.texto-inicio {
+    flex: 1;
+}
+
+.inicio h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.inicio h1 span {
+    color: white;
+}
+
+.inicio h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.inicio p {
+    margin-bottom: 15px;
+}
+
+/* FOTO INICIAL */
+.foto-inicio img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+/* BOTÕES */
+.botao {
+    display: inline-block;
+    background-color: #8050ad;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.botao:hover {
+    background-color: #633b8c;
+}
+
+/* SOBRE MIM */
+.sobre, .habilidades, .projetos {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.conteudo-sobre {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.conteudo-sobre img {
+    width: 220px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 4px solid white;
+}
+
+.conteudo-sobre p {
+    flex: 1;
+    text-align: left;
+    line-height: 1.8;
+    color: white;
+}
+
+/* HABILIDADES */
+.lista-habilidades {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.lista-habilidades span {
+    background-color: #a77bd1;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 20px;
+}
+
+/* PROJETOS */
+.projetos {
+    background-color: #b990dc;
+}
+
+.subtitulo {
+    margin-bottom: 35px;
+    color: white;
+}
+
+.container-projetos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: #a77bd1;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.conteudo {
+    padding: 20px;
+    color: white;
+}
+
+.conteudo h3 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.conteudo p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: white;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #8050ad;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+
+    .container-projetos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .foto-inicio img {
+        width: 230px;
+        height: 230px;
+    }
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .inicio {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 7%;
+    }
+
+    .inicio h1 {
+        font-size: 29px;
+    }
+
+    .inicio h2 {
+        font-size: 18px;
+    }
+
+    .foto-inicio img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .sobre, .habilidades, .projetos {
+        padding: 45px 7%;
+    }
+
+    .conteudo-sobre {
+        flex-direction: column;
+    }
+
+    .conteudo-sobre img {
+        width: 200px;
+        height: 220px;
+    }
+
+    .conteudo-sobre p {
+        text-align: center;
+    }
+
+    .container-projetos {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 200px;
+    }
+}
