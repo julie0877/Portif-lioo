@@ -1,4 +1,4 @@
-CREATE TABLE Alunos (
+CREATE TABLE Aluno (
     id INT PRIMARY KEY IDENTITY(1,1),
     nome VARCHAR(100) NOT NULL,
     turma VARCHAR(50) NOT NULL,
@@ -12,7 +12,7 @@ VALUES ('Elizabeth Woolridge Grant', '3º A', 'prof. João', 'lizzie.grant@gmail.c
 ('Sabina Hidalgo', '3º B', 'prof. Lisa', 'sabina.hidalgoo@gmail.com'),
 ('Christopher Andrés Álvarez García', '1º B', 'prof. Ozzy', 'cris.garcia2@yahoo.com');
 
-CREATE TABLE Turma (
+CREATE TABLE Turmas (
     Id INT PRIMARY KEY IDENTITY(1,1),
     alunos VARCHAR(100) NOT NULL,
     professor VARCHAR(100) NOT NULL,
@@ -26,7 +26,7 @@ VALUES ('Elizabeth Woolridge Grant', 'prof João', 'Biblioteca Central'),
 ('Sabina Hidalgo', 'prof Ozzy', 'Filmes');
 
 
-CREATE TABLE Projeto (
+CREATE TABLE Projetos (
     Id INT PRIMARY KEY IDENTITY(1,1),
     nome VARCHAR(100) NOT NULL,
     titulo VARCHAR(150) NOT NULL,
