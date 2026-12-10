@@ -77,6 +77,10 @@ button {
     cursor: pointer;
     transition: 0.3s;
 }
+.botoes {
+            display: flex;
+            gap: 10px;
+        }
 
 button:hover {
     background-color: #5d6696;

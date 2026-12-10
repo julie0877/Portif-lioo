@@ -48,11 +48,6 @@
             border-color: #007bff;
         }
 
-        .botoes {
-            display: flex;
-            gap: 10px;
-        }
-
         button {
             width: 50%;
             padding: 12px;
@@ -74,3 +69,14 @@
         button:hover {
             opacity: 0.85;
         }
+
+/* Ajuste para celular */
+@media (max-width: 480px) {
+    .login-box {
+        width: 95%;
+    }
+
+    .login-box h1 {
+        font-size: 26px;
+    }
+}
